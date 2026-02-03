@@ -1,0 +1,236 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Chibugan Cafe & More | Winterville, GA</title>
+    <meta name="description" content="Filipino comfort food, BBQ skewers,ube desserts & boba in Winterville, GA." />
+    <style>
+      :root{
+        --bg:#0b0b10;
+        --card:#12121a;
+        --muted:#b7b7c6;
+        --text:#f6f2ff;
+        --ube:#5B2C83;
+        --mango:#F6C445;
+        --cream:#FFF6E6;
+        --stroke:rgba(255,255,255,.10);
+        --shadow:0 20px 60px rgba(0,0,0,.45);
+        --r:18px;
+        --max:1100px;
+      }
+      *{box-sizing:border-box}
+      body{
+        margin:0; font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial;
+        background:
+          radial-gradient(900px 600px at 10% -10%, rgba(91,44,131,.45), transparent 55%),
+          radial-gradient(900px 700px at 95% 0%, rgba(246,196,69,.28), transparent 60%),
+          radial-gradient(900px 700px at 50% 120%, rgba(255,246,230,.12), transparent 55%),
+          var(--bg);
+        color:var(--text);
+        line-height:1.45;
+      }
+      a{color:inherit}
+      .wrap{max-width:var(--max); margin:0 auto; padding:26px 18px 70px}
+      .top{
+        display:flex; justify-content:space-between; align-items:center; gap:14px; flex-wrap:wrap;
+        position:sticky; top:0; z-index:10;
+        background:rgba(11,11,16,.6); backdrop-filter: blur(10px);
+        border-bottom:1px solid var(--stroke);
+        margin:0 -18px 16px; padding:12px 18px;
+      }
+      .brand{display:flex; align-items:center; gap:10px; text-decoration:none; font-weight:900}
+      .dot{width:12px; height:12px; border-radius:50%; background:linear-gradient(135deg,var(--ube),var(--mango))}
+      .nav{display:flex; gap:10px; flex-wrap:wrap; color:var(--muted); font-weight:700}
+      .nav a{padding:8px 10px; border-radius:12px; text-decoration:none}
+      .nav a:hover{background:rgba(255,255,255,.06); color:var(--text)}
+      .hero{
+        display:grid; grid-template-columns:1.2fr .8fr; gap:16px; align-items:stretch;
+      }
+      @media (max-width: 900px){ .hero{grid-template-columns:1fr} .top{position:relative} }
+      .card{
+        background:linear-gradient(180deg, rgba(255,255,255,.06), rgba(255,255,255,.03));
+        border:1px solid var(--stroke);
+        border-radius:var(--r);
+        box-shadow:var(--shadow);
+        overflow:hidden;
+      }
+      .pad{padding:22px}
+      h1{margin:0 0 10px; font-size:40px; line-height:1.05}
+      .sub{margin:0 0 16px; color:var(--muted)}
+      .pills{display:flex; gap:10px; flex-wrap:wrap; margin:14px 0}
+      .pill{
+        display:inline-flex; gap:8px; align-items:center;
+        padding:10px 12px; border-radius:999px;
+        background:rgba(255,255,255,.06); border:1px solid var(--stroke);
+        font-weight:800; font-size:13px;
+      }
+      .btns{display:flex; gap:10px; flex-wrap:wrap; margin-top:14px}
+      .btn{
+        display:inline-flex; align-items:center; justify-content:center; gap:10px;
+        padding:12px 14px; border-radius:14px; text-decoration:none; font-weight:900;
+        border:1px solid var(--stroke); background:rgba(255,255,255,.06);
+      }
+      .btn:hover{transform:translateY(-1px); background:rgba(255,255,255,.09)}
+      .btn.primary{
+        border:0; color:#0b0b10;
+        background:linear-gradient(135deg, rgba(91,44,131,.95), rgba(246,196,69,.92));
+      }
+      .photo{aspect-ratio:4/3; background:#111}
+      .photo img{width:100%; height:100%; object-fit:cover; display:block}
+      section{margin-top:18px}
+      .head{display:flex; justify-content:space-between; gap:12px; flex-wrap:wrap; margin:10px 0 12px}
+      .head h2{margin:0; font-size:22px}
+      .head p{margin:0; color:var(--muted); max-width:70ch}
+      .grid2{display:grid; grid-template-columns:1fr 1fr; gap:12px}
+      @media (max-width: 900px){ .grid2{grid-template-columns:1fr} }
+      ul{margin:0; padding-left:18px; color:var(--muted)}
+      li{margin:8px 0}
+      .reviews{display:grid; grid-template-columns:repeat(3,1fr); gap:12px}
+      @media (max-width: 1000px){ .reviews{grid-template-columns:1fr} }
+      .review{padding:16px; border-radius:18px; border:1px solid var(--stroke); background:rgba(255,255,255,.04)}
+      .stars{color:rgba(246,196,69,.95); letter-spacing:2px; font-weight:900}
+      .footer{margin-top:20px; padding:16px; border-radius:var(--r); border:1px solid var(--stroke); background:rgba(255,255,255,.03); color:var(--muted); font-size:13px}
+    </style>
+  </head>
+  <body>
+    <div class="wrap">
+      <div class="top">
+        <a class="brand" href="#top"><span class="dot"></span>Chibugan Cafe & More</a>
+        <div class="nav">
+          <a href="#menu">What they sell</a>
+          <a href="#gallery">Photos</a>
+          <a href="#reviews">Reviews</a>
+          <a href="#visit">Visit</a>
+        </div>
+      </div>
+
+      <main id="top" class="hero">
+        <div class="card pad">
+          <h1>Kumain tayo! 🇵🇭</h1>
+          <p class="sub">
+            Filipino comfort food • BBQ skewers • halo-halo • ube desserts • boba — in Winterville, GA.
+          </p>
+          <div class="pills">
+            <span class="pill">🍜 Filipino classics</span>
+            <span class="pill">🍧 Halo-halo</span>
+            <span class="pill">🍠 Ube treats</span>
+            <span class="pill">🥤 Boba</span>
+            <span class="pill">🛒 Mini market</span>
+          </div>
+          <div class="btns">
+            <a class="btn primary" target="_blank" rel="noopener"
+               href="https://www.google.com/maps/search/?api=1&query=Chibugan%20Cafe%20%26%20More%2C%20302%20Athens%20Rd%2C%20Winterville%2C%20GA%2030683">
+              📍 Get Directions
+            </a>
+            <a class="btn" target="_blank" rel="noopener"
+               href="https://www.facebook.com/p/Chibugan-Cafe-More-100066498215900/">
+              👍 Facebook
+            </a>
+          </div>
+          <p class="sub" style="margin-top:14px">
+            Known for adobo, pancit, lumpia, BBQ pork skewers — and desserts like halo-halo and ube.
+          </p>
+        </div>
+
+        <div class="card photo" aria-label="Chibugan photo">
+          <img alt="Chibugan Cafe & More interior"
+               src="https://assets.simpleviewinc.com/simpleview/image/upload/c_fill%2Ch_515%2Cq_75%2Cw_768/v1/crm/athens/Dining-Room_47AC1673-BE5C-5488-801377C053F42AB5-47ac1535ba1792e_47ac255a-912a-d9c2-d6f4660ce37d9c27.jpg">
+        </div>
+      </main>
+
+      <section id="menu">
+        <div class="head">
+          <h2>What they sell</h2>
+          <p>Filipino favorites + desserts and drinks (great for first-timers).</p>
+        </div>
+        <div class="grid2">
+          <div class="card pad">
+            <h3 style="margin:0 0 10px">Mga Ulam (Mains)</h3>
+            <ul>
+              <li>Adobo</li>
+              <li>Pancit (noodles)</li>
+              <li>Lumpia (crispy rolls)</li>
+              <li>BBQ pork skewers + rice</li>
+              <li>Rotating specials</li>
+            </ul>
+          </div>
+          <div class="card pad">
+            <h3 style="margin:0 0 10px">Matamis + Inumin (Sweets & Drinks)</h3>
+            <ul>
+              <li>Halo-halo</li>
+              <li>Ube desserts / ube ice cream</li>
+              <li>Bubble tea / boba</li>
+              <li>Mini market snacks & drinks</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section id="gallery">
+        <div class="head">
+          <h2>Photos</h2>
+          <p>A few colorful snapshots (swap these with your favorites anytime).</p>
+        </div>
+        <div class="grid2">
+          <div class="card photo">
+            <img alt="Pork skewer plate"
+                 src="https://assets.simpleviewinc.com/simpleview/image/upload/c_fill%2Ch_515%2Cq_75%2Cw_768/v1/crm/athens/Chibugan-Pork-Skewer-Plate_47B3FC1B-FFD9-752D-FFC60ABCBF6E2AB9-47b3fb56ad83248_47b406e6-f52e-98e1-7e1d70f21cb0a6d0.jpg">
+          </div>
+          <div class="card photo">
+            <img alt="Ube dessert"
+                 src="https://assets.simpleviewinc.com/simpleview/image/upload/c_fill%2Ch_515%2Cq_75%2Cw_768/v1/crm/athens/ube-cake_47F7C4B8-BE0D-CEFD-43EA7F5DF94E4C3C-47f7c370ad754b1_47f7cd7c-937d-477a-974df98b1cba24f1.jpg">
+          </div>
+        </div>
+      </section>
+
+      <section id="reviews">
+        <div class="head">
+          <h2>Tita-approved reviews</h2>
+          <p>Short summaries of what people consistently praise.</p>
+        </div>
+        <div class="reviews">
+          <div class="review">
+            <div class="stars">★★★★★</div>
+            <p><strong>Authentic flavor.</strong> Fresh Filipino classics like adobo, pancit, and lumpia get the most love.</p>
+          </div>
+          <div class="review">
+            <div class="stars">★★★★★</div>
+            <p><strong>Friendly service.</strong> Cozy “hidden gem” vibe that feels welcoming.</p>
+          </div>
+          <div class="review">
+            <div class="stars">★★★★★</div>
+            <p><strong>Desserts hit.</strong> Halo-halo + ube treats are the repeat recommendations.</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="visit">
+        <div class="head">
+          <h2>Visit</h2>
+          <p>302 Athens Rd, Winterville, GA 30683</p>
+        </div>
+        <div class="card pad">
+          <p style="margin:0; color:var(--muted)">
+            <strong style="color:var(--text)">Hours (double-check before you go):</strong><br>
+            Mon: Closed · Tue–Fri: 7:30am–8pm · Sat: 11am–8pm · Sun: Closed
+          </p>
+          <div class="btns" style="margin-top:14px">
+            <a class="btn primary" target="_blank" rel="noopener"
+               href="https://www.google.com/maps/search/?api=1&query=Chibugan%20Cafe%20%26%20More%2C%20302%20Athens%20Rd%2C%20Winterville%2C%20GA%2030683">
+              📍 Directions
+            </a>
+            <a class="btn" target="_blank" rel="noopener"
+               href="https://www.visitathensga.com/listing/chibugan-cafe-%26-more/5275/">
+              📷 More photos
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <div class="footer">
+        Fan-made template page. Photos sourced from Visit Athens listing.
+      </div>
+    </div>
+  </body>
+</html>
